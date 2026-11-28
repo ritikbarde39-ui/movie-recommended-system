@@ -4,6 +4,9 @@ import streamlit as st
 import pickle
 import pandas as pd
 import requests
+import os
+
+api_key = os.getenv("0c09083bbf5d2bb39977d5993205d620")
 
 
 def fetch_poster(movie_id):
